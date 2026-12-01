@@ -61,6 +61,13 @@ For our member variables we made a speed variable and positions for the bat and 
 ### W9
 I drew my plan on paper, so there's not an actual link that I can send to be able to view it. I did decide to go with the 2D final, and I worked on setting up the beginning of a tilemap. I have the basic structure, with a border and an inside. I also have created several different Tile Palettes so I can use different sprites and art assets to make the scene my own.
 
+### W10
+<img width="889" height="667" alt="mail google" src="https://github.com/user-attachments/assets/68053ec7-e753-4525-baad-b2c2de74fadd" />
+
+The image above is my plan for the final, with an enum box connecting to Item showing the different rarities. The rarities are also added the the Player. For the work I did in class, I got the player unstuck, and actually made it able to move. I fine-tuned the platforms so that the player can actually jump on them and changed the collider2D from Square to Capsule so the player doesn't hitch on certain platforms and gameObjects or the platforms.
+
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
